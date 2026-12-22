@@ -1,6 +1,6 @@
 # Trigon Network
 
-<p align="center"><img src="assets/trigon-network.png" width="450" alt="Trigon Network Logo"></p>
+<p align="center"><img src="../assets/trigon-network.png" width="450" alt="Trigon Network Logo"></p>
 
 Trigon Network is an organization that investigates cybercrime and reports it, sometimes helping stop malicious operations entirely. The organization works with the community. People submit reports about suspicious activity or incidents they believe Trigon Network should investigate.
 
